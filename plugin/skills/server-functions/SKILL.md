@@ -1,19 +1,7 @@
 ---
 name: server-functions
-description: >-
-  createServerFn (GET/POST), validator (Zod or function),
-  useServerFn hook, server context utilities (getRequest,
-  getRequestHeader, setResponseHeader, setResponseStatus), error
-  handling (throw errors, redirect, notFound), streaming, FormData
-  handling, file organization (.functions.ts, .server.ts).
-metadata:
-  type: sub-skill
-  library: tanstack-start
-  library_version: '1.170.14'
-requires:
-  - start-core
-sources:
-  - TanStack/router:docs/start/framework/react/guide/server-functions.md
+description: Como escrever funções de servidor no TanStack Start (createServerFn, validação com Zod, erros, redirecionamento). Use ao ler ou gravar dados, ou ao chamar um serviço externo, num projeto do Canteiro.
+license: MIT
 ---
 
 # Server Functions
