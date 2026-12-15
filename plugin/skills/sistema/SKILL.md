@@ -1,0 +1,50 @@
+---
+name: sistema
+description: Banco de dados, login, formulários, painel, pagamento, e-mail e WhatsApp no Canteiro. Use antes de guardar qualquer dado ou criar área restrita.
+---
+
+# Sistema
+
+## Regra que não se quebra
+O navegador nunca fala com o banco. Todo dado passa por função de servidor, que confere a entrada e a permissão.
+
+```ts
+// src/lib/pedidos.ts
+import { createServerFn } from "@tanstack/react-start";
+import { z } from "zod";
+
+export const criarPedido = createServerFn({ method: "POST" })
+  .inputValidator(z.object({ nome: z.string().trim().min(2).max(120), telefone: z.string().trim().min(10).max(20) }))
+  .handler(async ({ data }) => {
+    const { banco } = await import("./banco.server");
+    await banco()`insert into pedidos (nome, telefone) values (${data.nome}, ${data.telefone})`;
+    return { ok: true };
+  });
+
+export const listarPedidos = createServerFn({ method: "GET" }).handler(async () => {
+  await (await import("./acesso.server")).exigirPessoa();
+  const { banco } = await import("./banco.server");
+  return banco()<{ id: string; nome: string }[]>`select id::text, nome from pedidos order by criado_em desc limit 200`;
+});
+```
+
+- Valores sempre dentro de `${}` do `` sql`` ``. Nunca junte texto para formar consulta.
+- Arquivo com segredo ou banco termina em `.server.ts` e é importado dentro do `handler`.
+- Esconder o botão não protege. Quem protege é `exigirPessoa()` na função, inclusive para editar e apagar.
+- Se cada pessoa só vê o que é dela, filtre por `pessoa.id` na consulta, vindo da sessão e nunca do navegador.
+
+## Banco
+`banco_alterar` cria tabelas e guarda o histórico em `banco/`. Toda tabela com `id bigint generated always as identity primary key`, `criado_em timestamptz not null default now()`, `not null` e `check` onde couber, e índice nas colunas de busca. Datas em `timestamptz`, dinheiro em centavos (`bigint`).
+
+A prévia e o site usam o mesmo banco. Com o site no ar, só acrescente; para remover coluna, primeiro publique o código que não a usa.
+
+## Receitas
+- **Formulário público**: campo invisível para robô (se vier preenchido, responda ok e não grave), limite de envios por hora contado no banco, aviso de sucesso claro, e o dado aparece no painel.
+- **Login e painel**: `adicionar_login`, depois `convidar_pessoa`. Não há cadastro aberto; se o negócio precisar, converse antes.
+- **Agenda**: restrição única no horário no banco, não só na tela. Grave com fuso `America/Sao_Paulo`.
+- **Pagamento**: página hospedada do provedor (Stripe, Mercado Pago). Nunca receba número de cartão. Só marque como pago pelo aviso do provedor com assinatura conferida, e trate aviso repetido. Comece no modo de teste.
+- **E-mail**: serviço próprio (Resend, por exemplo) com a chave em `pedir_segredo`. Se o envio falhar, o dado já tem de estar salvo.
+- **WhatsApp**: o mais simples é um link `https://wa.me/55DDDNUMERO?text=...`. Envio automático exige serviço contratado.
+
+## Provar que funciona
+Depois de montar a prévia, peça para a pessoa enviar um teste ou use a própria tela, confira com `banco_consultar` e apague o teste com o sim dela. Se falhar, `ver_registros`.
