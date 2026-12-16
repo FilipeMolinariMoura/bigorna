@@ -408,14 +408,7 @@ Use `aria-live` regions to announce dynamic content changes without moving focus
 
 Prefer a live Lighthouse audit that returns failing rendered nodes directly to the agent. With Chrome DevTools MCP, this is `lighthouse_audit`. Otherwise:
 
-```bash
-# Lighthouse accessibility audit
-npx lighthouse https://example.com --only-categories=accessibility
-
-# axe-core
-npm install @axe-core/cli -g
-axe https://example.com
-```
+Use a ferramenta `fotografar` da Bigorna, que mede contraste, alvo de toque e texto alternativo.
 
 ### Manual testing
 
