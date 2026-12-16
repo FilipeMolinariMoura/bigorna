@@ -13,6 +13,11 @@ Prefere só o conector? Em **Personalizar**, **Conectores**, **Adicionar conecto
 
 No Claude Code: `/plugin marketplace add FilipeMolinariMoura/canteiro` e `/plugin install canteiro@canteiro`.
 
+## Exemplos de pedido
+- *Quero um site para a padaria do meu pai, em Jaraguá do Sul. Faz pão de fermentação natural, cuca e aceita encomenda.* Recebe a prévia de um site completo, com fotos e textos, e a lista do que falta informar.
+- *Preciso de um site para minha oficina. O cliente pede orçamento pelo site e eu vejo os pedidos num painel.* Recebe site, formulário, banco de dados e painel com login, testados de ponta a ponta.
+- *No site da padaria, troca o horário de sábado para 7h às 13h e me mostra antes de publicar.* Recebe a prévia da mudança; o site no ar só muda com o seu sim.
+
 ## O que vem dentro
 - **Conector**: 27 ferramentas para criar, editar, buscar fotos e fontes, ver, testar, publicar, voltar versão, cuidar do banco, do login e do domínio.
 - **Guias em português**: começar, páginas, desenho, referência, movimento, sistema, consertar e pôr no ar.
