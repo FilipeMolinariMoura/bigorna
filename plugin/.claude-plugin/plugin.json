@@ -1,12 +1,12 @@
 {
-  "name": "canteiro",
-  "version": "0.3.0",
+  "name": "bigorna",
+  "version": "0.4.0",
   "description": "Crie, publique e mantenha sites e sistemas completos conversando em português, sem saber programar.",
   "author": {
     "name": "Filipe Molinari"
   },
-  "homepage": "https://github.com/FilipeMolinariMoura/canteiro",
-  "repository": "https://github.com/FilipeMolinariMoura/canteiro",
+  "homepage": "https://github.com/FilipeMolinariMoura/bigorna",
+  "repository": "https://github.com/FilipeMolinariMoura/bigorna",
   "license": "MIT",
   "keywords": [
     "sites",
@@ -16,7 +16,7 @@
     "publicar",
     "banco de dados"
   ],
-  "privacyPolicyUrl": "https://canteiro.romainsidesales.com/privacidade",
-  "documentationUrl": "https://github.com/FilipeMolinariMoura/canteiro#readme",
-  "supportUrl": "https://github.com/FilipeMolinariMoura/canteiro/issues"
+  "privacyPolicyUrl": "https://bigorna.romainsidesales.com/privacidade",
+  "documentationUrl": "https://github.com/FilipeMolinariMoura/bigorna#readme",
+  "supportUrl": "https://github.com/FilipeMolinariMoura/bigorna/issues"
 }

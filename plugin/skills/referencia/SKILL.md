@@ -1,6 +1,6 @@
 ---
 name: referencia
-description: Usa um site, print ou marca como referência de estilo num projeto do Canteiro. Use quando a pessoa disser "quero parecido com este", mandar um print, um link ou o Instagram da empresa.
+description: Usa um site, print ou marca como referência de estilo num projeto da Bigorna. Use quando a pessoa disser "quero parecido com este", mandar um print, um link ou o Instagram da empresa.
 ---
 
 # Trabalhar com referência

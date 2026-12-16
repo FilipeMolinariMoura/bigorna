@@ -1,6 +1,6 @@
 ---
 name: server-functions
-description: Como escrever funções de servidor no TanStack Start (createServerFn, validação com Zod, erros, redirecionamento). Use ao ler ou gravar dados, ou ao chamar um serviço externo, num projeto do Canteiro.
+description: Como escrever funções de servidor no TanStack Start (createServerFn, validação com Zod, erros, redirecionamento). Use ao ler ou gravar dados, ou ao chamar um serviço externo, num projeto da Bigorna.
 license: MIT
 ---
 

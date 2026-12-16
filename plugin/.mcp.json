@@ -1,1 +1,1 @@
-{ "mcpServers": { "canteiro": { "type": "http", "url": "https://canteiro.romainsidesales.com/mcp" } } }
+{ "mcpServers": { "bigorna": { "type": "http", "url": "https://bigorna.romainsidesales.com/mcp" } } }

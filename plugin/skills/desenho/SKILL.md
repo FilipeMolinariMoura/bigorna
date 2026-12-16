@@ -1,6 +1,6 @@
 ---
 name: desenho
-description: Direção visual do Canteiro. Use antes de criar ou mudar qualquer tela, para que o site tenha cara própria e não pareça feito por máquina, e para conferir as fotos da prévia.
+description: Direção visual da Bigorna. Use antes de criar ou mudar qualquer tela, para que o site tenha cara própria e não pareça feito por máquina, e para conferir as fotos da prévia.
 ---
 
 # Desenho

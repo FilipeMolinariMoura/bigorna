@@ -1,6 +1,6 @@
 {
-  "name": "canteiro",
+  "name": "bigorna",
   "owner": { "name": "Filipe Molinari" },
   "metadata": { "description": "Crie e publique sites e sistemas conversando com o Claude." },
-  "plugins": [ { "name": "canteiro", "source": "./plugin", "description": "Do pedido ao site no ar, em português simples: páginas, banco de dados, login, painel, prévia, publicação e domínio.", "category": "development" } ]
+  "plugins": [ { "name": "bigorna", "source": "./plugin", "description": "Do pedido ao site no ar, em português simples: páginas, banco de dados, login, painel, prévia, publicação e domínio.", "category": "development" } ]
 }

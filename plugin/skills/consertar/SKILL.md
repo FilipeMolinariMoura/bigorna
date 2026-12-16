@@ -1,6 +1,6 @@
 ---
 name: consertar
-description: Método para achar e corrigir defeitos em projetos do Canteiro. Use quando algo não funciona, a prévia não monta, uma tela aparece quebrada ou a pessoa diz que "parou".
+description: Método para achar e corrigir defeitos em projetos da Bigorna. Use quando algo não funciona, a prévia não monta, uma tela aparece quebrada ou a pessoa diz que "parou".
 ---
 
 # Consertar

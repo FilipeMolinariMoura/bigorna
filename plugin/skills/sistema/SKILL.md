@@ -1,6 +1,6 @@
 ---
 name: sistema
-description: Banco de dados, login, formulários, painel, pagamento, e-mail e WhatsApp no Canteiro. Use antes de guardar qualquer dado ou criar área restrita.
+description: Banco de dados, login, formulários, painel, pagamento, e-mail e WhatsApp na Bigorna. Use antes de guardar qualquer dado ou criar área restrita.
 ---
 
 # Sistema
@@ -13,6 +13,7 @@ O navegador nunca fala com o banco. Todo dado passa por função de servidor, qu
 import { createServerFn } from "@tanstack/react-start";
 import { z } from "zod";
 
+// publico: o visitante envia o próprio pedido pelo site
 export const criarPedido = createServerFn({ method: "POST" })
   .inputValidator(z.object({ nome: z.string().trim().min(2).max(120), telefone: z.string().trim().min(10).max(20) }))
   .handler(async ({ data }) => {
@@ -28,6 +29,7 @@ export const listarPedidos = createServerFn({ method: "GET" }).handler(async () 
 });
 ```
 
+- Toda função de servidor ou começa com `exigirPessoa()` ou leva na linha de cima `// publico: motivo`. Sem um dos dois a prévia não monta. `publico` só para o que um estranho pode ver ou fazer: enviar formulário, ver horário livre. Nunca para lista de clientes, pedidos ou pessoas, mesmo que assim a trava passe.
 - Valores sempre dentro de `${}` do `` sql`` ``. Nunca junte texto para formar consulta.
 - Arquivo com segredo ou banco termina em `.server.ts` e é importado dentro do `handler`.
 - Esconder o botão não protege. Quem protege é `exigirPessoa()` na função, inclusive para editar e apagar.
@@ -51,8 +53,8 @@ A prévia e o site usam o mesmo banco. Com o site no ar, só acrescente; para re
 
 ## Provar que funciona
 Nunca entregue dizendo "falta testar". `testar` clica e preenche como uma pessoa:
-1. O cliente: preencha com nome "Teste Canteiro", envie e espere o texto de sucesso.
-2. A equipe: `como_equipe: true`, caminho `/painel`, e espere "Teste Canteiro" aparecer. Faça também a ação principal do painel.
+1. O cliente: preencha com nome "Teste Bigorna", envie e espere o texto de sucesso.
+2. A equipe: `como_equipe: true`, caminho `/painel`, e espere "Teste Bigorna" aparecer. Faça também a ação principal do painel.
 3. O erro: envie vazio, ou repita o mesmo horário, e veja se a mensagem ajuda.
 4. Sem login, `/painel` tem de mandar para a entrada.
 

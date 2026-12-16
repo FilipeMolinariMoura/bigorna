@@ -1,6 +1,6 @@
 ---
 name: no-ar
-description: Publicação no Canteiro. Use para pôr um site no ar, ligar domínio próprio, voltar uma versão, ou cuidar de privacidade, busca no Google e manutenção.
+description: Publicação na Bigorna. Use para pôr um site no ar, ligar domínio próprio, voltar uma versão, ou cuidar de privacidade, busca no Google e manutenção.
 ---
 
 # Pôr no ar

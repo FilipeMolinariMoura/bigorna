@@ -1,6 +1,6 @@
 ---
 name: movimento
-description: Animação e microinteração em sites e sistemas do Canteiro. Use quando a pessoa pedir algo animado, vivo, fluido ou "com cara de caro", e ao criar botões, menus, janelas, listas e transições.
+description: Animação e microinteração em sites e sistemas da Bigorna. Use quando a pessoa pedir algo animado, vivo, fluido ou "com cara de caro", e ao criar botões, menus, janelas, listas e transições.
 ---
 
 # Movimento

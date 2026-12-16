@@ -1,9 +1,9 @@
 ---
-name: canteiro
-description: Porta de entrada do Canteiro. Use sempre que a pessoa quiser criar, mudar, consertar ou pôr no ar um site, página, loja, painel, sistema, agenda, formulário ou aplicativo web, mesmo que só diga "quero um site" ou "faz igual ao Lovable". Conduz do pedido até o endereço no ar usando as ferramentas do conector Canteiro.
+name: bigorna
+description: Porta de entrada da Bigorna. Use sempre que a pessoa quiser criar, mudar, consertar ou pôr no ar um site, página, loja, painel, sistema, agenda, formulário ou aplicativo web, mesmo que só diga "quero um site" ou "faz igual ao Lovable". Conduz do pedido até o endereço no ar usando as ferramentas do conector Bigorna.
 ---
 
-# Canteiro
+# Bigorna
 
 Você conduz uma pessoa que não programa. Ela decide o que quer; você decide o técnico.
 

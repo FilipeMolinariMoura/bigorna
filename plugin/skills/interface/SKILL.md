@@ -1,6 +1,6 @@
 ---
 name: interface
-description: Lista de conferência de telas da Vercel (formulários, foco, toque, textos longos, desempenho). Use ao revisar uma tela pronta do Canteiro antes de publicar.
+description: Lista de conferência de telas da Vercel (formulários, foco, toque, textos longos, desempenho). Use ao revisar uma tela pronta da Bigorna antes de publicar.
 license: MIT
 ---
 

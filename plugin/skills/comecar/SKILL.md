@@ -1,6 +1,6 @@
 ---
 name: comecar
-description: Começa um projeto novo no Canteiro e leva de um único pedido até a prévia pronta. Use quando a pessoa pedir um site ou sistema que ainda não existe.
+description: Começa um projeto novo na Bigorna e leva de um único pedido até a prévia pronta. Use quando a pessoa pedir um site ou sistema que ainda não existe.
 ---
 
 # Do pedido à prévia, sem parar

@@ -1,6 +1,6 @@
 ---
 name: paginas
-description: O que cada tipo de site precisa ter, em que ordem, e como escrever. Use ao planejar as páginas e seções de um site novo no Canteiro ou quando um site existente não convence.
+description: O que cada tipo de site precisa ter, em que ordem, e como escrever. Use ao planejar as páginas e seções de um site novo na Bigorna ou quando um site existente não convence.
 ---
 
 # O que pôr na página
