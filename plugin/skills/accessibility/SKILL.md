@@ -48,17 +48,17 @@ If the live tools are unavailable, use Lighthouse CLI or axe for automated cover
 **Images require alt text:**
 ```html
 <!-- ❌ Missing alt -->
-<img src="chart.png">
+<img src="chart">
 
 <!-- ✅ Descriptive alt -->
-<img src="chart.png" alt="Bar chart showing 40% increase in Q3 sales">
+<img src="chart" alt="Bar chart showing 40% increase in Q3 sales">
 
 <!-- ✅ Decorative image (empty alt) -->
-<img src="decorative-border.png" alt="" role="presentation">
+<img src="decorative-border" alt="" role="presentation">
 
 <!-- ✅ Complex image with longer description -->
 <figure>
-  <img src="infographic.png" alt="2024 market trends infographic" 
+  <img src="infographic" alt="2024 market trends infographic" 
        aria-describedby="infographic-desc">
   <figcaption id="infographic-desc">
     <!-- Detailed description -->

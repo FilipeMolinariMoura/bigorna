@@ -10,7 +10,7 @@ Copiadas de versões fixas, sem script executável. Licenças em `licencas/` e j
 | seo, accessibility | addyosmani/web-quality-skills | afa8da942115f2961fdbfa80807ea0b232ff6c00 | MIT |
 | interface | vercel-labs/web-interface-guidelines (command.md, cabeçalho adaptado) | 434b7f91364665f2f733b310ec54809bf8f37937 | MIT |
 
-Alterações: o cabeçalho de `server-functions` e o nome de `postgres` foram adaptados. O texto dos guias é o original.
+Alterações: o cabeçalho de `server-functions` e o nome de `postgres` foram adaptados. Nos exemplos de `seo` e `accessibility`, os endereços de imagem ficaram sem a extensão do arquivo. O resto do texto é o original.
 
 ## Ideias aproveitadas, com texto nosso
 

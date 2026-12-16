@@ -9,6 +9,7 @@ A pessoa disse uma frase. Ela espera ver um site pronto, não um questionário. 
 
 ## 1. Decida (para você, sem mostrar)
 - Quem chega, com que dúvida, e o que deve fazer ao sair: uma ação principal.
+- A ideia única da primeira tela: guia `desenho`, "Primeiro a ideia". Escreva as três frases antes de escolher cor, letra ou foto; as fotos que você busca servem a ela.
 - Páginas e seções: guia `paginas`. Visual: guia `desenho`.
 - O que guarda dado: só o que o pedido exige. Agenda, pedidos, cadastro ou painel pedem o guia `sistema`.
 - O que falta saber. Não invente: vai vazio em `src/lib/negocio.ts` e vira a pergunta do final.
@@ -21,8 +22,8 @@ A pessoa disse uma frase. Ela espera ver um site pronto, não um questionário. 
 Um `escrever_arquivos` com:
 - `src/lib/negocio.ts`: nome, frase e o que a pessoa contou. Mantenha os campos e o `linkWhatsapp`.
 - `src/styles.css`: troque as cores e mantenha o resto. Texto, botão e link já com contraste.
-- `src/components/`: topo, rodapé e as peças. `src/routes/`: as páginas.
-- `public/favicon.svg`: uma forma simples da marca, legível em 16 pixels.
+- `src/components/`: a peça da ideia primeiro, depois topo, rodapé e o resto. `src/routes/`: as páginas.
+- o ícone do site, `favicon` em formato SVG dentro de `public/`: uma forma simples da marca, legível em 16 pixels.
 - `PROJETO.md`, a memória do projeto: Para quem e para quê, Páginas, O que fica guardado, Visual (regras que dá para conferir), Decisões e pendências com data. Sem senha nem dado de cliente.
 
 Site inteiro, com texto final em todas as seções. Nada de "em breve", enchimento ou botão que não leva a lugar nenhum. O bloco que depende de dado vazio não aparece: `{negocio.endereco && ...}`. Confira que a página continua bonita sem ele.
@@ -34,7 +35,7 @@ Site inteiro, com texto final em todas as seções. Nada de "em breve", enchimen
 4. `criar_capa`, `montar_previa`, fotografe de novo a página inteira nas duas telas. Se ainda houver algo claramente errado, mais uma volta. Depois entregue.
 
 ## 5. Entregue
-O link primeiro. Diga o que foi testado de verdade. Em até cinco linhas: o que o site tem e a decisão de visual. Depois, numa lista só, o que falta: WhatsApp, endereço, horário, fotos próprias (`pedir_arquivo`), preços. Diga que as fotos são de acervo, se forem. Termine com uma sugestão concreta do próximo passo e lembre que nada está no ar até ela mandar publicar.
+O link primeiro. Diga o que foi testado de verdade. Em até cinco linhas: a ideia da primeira tela, com o convite para mexer nela, e o que o site tem. Depois, numa lista só, o que falta: WhatsApp, endereço, horário, fotos próprias (`pedir_arquivo`), preços. Diga que as fotos são de acervo, se forem. Termine com uma sugestão concreta do próximo passo e lembre que nada está no ar até ela mandar publicar.
 
 ## Como o projeto é por dentro
 - Páginas: `src/routes/`. `index.tsx` é a inicial; `contato.tsx` vira `/contato`. Cada uma usa `createFileRoute("/contato")({ head: () => ({ meta: [{ title }, { name: "description", content }] }), component })`.

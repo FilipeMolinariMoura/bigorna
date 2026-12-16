@@ -11,7 +11,7 @@ Use the type that matches the page's visible content and current search-feature 
   "@type": "Organization",
   "name": "Example Company",
   "url": "https://example.com",
-  "logo": "https://example.com/logo.png",
+  "logo": "https://example.com/logo",
   "sameAs": [
     "https://twitter.com/example",
     "https://linkedin.com/company/example"
@@ -34,7 +34,7 @@ Use the type that matches the page's visible content and current search-feature 
   "@type": "Article",
   "headline": "How to Choose the Right Widget",
   "description": "Complete guide to selecting widgets for your needs.",
-  "image": "https://example.com/article-image.jpg",
+  "image": "https://example.com/article-image",
   "author": {
     "@type": "Person",
     "name": "Jane Smith",
@@ -45,7 +45,7 @@ Use the type that matches the page's visible content and current search-feature 
     "name": "Example Blog",
     "logo": {
       "@type": "ImageObject",
-      "url": "https://example.com/logo.png"
+      "url": "https://example.com/logo"
     }
   },
   "datePublished": "2024-01-15",
@@ -62,7 +62,7 @@ Use the type that matches the page's visible content and current search-feature 
   "@context": "https://schema.org",
   "@type": "Product",
   "name": "Blue Widget Pro",
-  "image": "https://example.com/blue-widget.jpg",
+  "image": "https://example.com/blue-widget",
   "description": "Premium blue widget with advanced features.",
   "brand": {
     "@type": "Brand",

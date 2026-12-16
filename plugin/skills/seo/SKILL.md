@@ -132,10 +132,10 @@ https://example.com/products/item/category/subcategory/blue-widget-2024-sale-dis
 
 ```html
 <!-- Ensure all resources use HTTPS -->
-<img src="https://example.com/image.jpg">
+<img src="https://example.com/image">
 
 <!-- Not: -->
-<img src="http://example.com/image.jpg">
+<img src="http://example.com/image">
 ```
 
 **Security headers for SEO trust signals:**
@@ -213,10 +213,10 @@ Treat title-link rewriting separately from truncation. Google may build a differ
 
 ```html
 <!-- ❌ Poor image SEO -->
-<img src="IMG_12345.jpg">
+<img src="IMG_12345">
 
 <!-- ✅ Optimized image -->
-<img src="blue-widget-product-photo.webp"
+<img src="blue-widget-product-photo"
      alt="Blue widget with chrome finish, side view showing control panel"
      width="800"
      height="600"
