@@ -20,7 +20,7 @@ description: Publicação no Canteiro. Use para pôr um site no ar, ligar domín
 `ligar_dominio` confere e, se faltar, devolve o que configurar. Explique passo a passo para o lugar onde a pessoa comprou o domínio. Se o domínio já tem um site em uso, avise que ele será trocado. Os registros MX e TXT são do e-mail: não se mexe.
 
 ## Busca no Google
-Título e descrição próprios por página, `public/robots.txt`, `public/sitemap.xml` quando houver domínio, imagem de compartilhamento (`og:image`) com endereço completo. O guia `seo` tem o detalhe.
+Título e descrição próprios por página, `public/robots.txt`, `public/sitemap.xml` quando houver domínio, imagem de compartilhamento (`og:image`) com endereço completo. Acrescente `public/llms.txt`, um resumo curto do negócio para os assistentes de IA. Depois do domínio ligado, oriente a pessoa a cadastrar o site no Google Search Console e enviar o sitemap: sem isso, pode demorar semanas para aparecer. Explique que aparecer em primeiro não se promete. O guia `seo` tem o detalhe.
 
 ## Depois
 - Voltar atrás: `voltar_versao`, mostrar, `publicar`. Os dados do banco não voltam junto.

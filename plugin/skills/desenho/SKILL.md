@@ -11,13 +11,31 @@ Esta é a única autoridade de visual do projeto. Se a pessoa tem marca, a marca
 Escreva para você, em poucas linhas:
 - **Assunto**: o que é próprio deste negócio (material, ferramenta, lugar, ritmo). É daí que sai a ideia visual.
 - **Cores**: de 4 a 6, com função. Uma cor de marca, usada com economia.
-- **Letra**: uma ou duas famílias, com motivo. Hospede em `public/` (woff2) e declare com `@font-face`.
+- **Letra**: uma ou duas famílias, com motivo. `usar_fontes` instala qualquer uma do Google Fonts. Fuja das que todo mundo usa: Inter, Roboto, Poppins, Montserrat, Playfair, Fraunces, Instrument Serif, Space Grotesk.
 - **Uma coisa memorável**: só uma. O resto fica quieto.
+
+**Cores que funcionam**: duas que combinam ocupam quase tudo; a terceira, inesperada, só aparece no que deve ser clicado. **Pares de letra gratuitos** para começar a pensar, não para repetir: Nunito Sans com Bowlby One, Oswald com uma manuscrita, Familjen Grotesk com Young Serif, Bricolage Grotesque sozinha, Hanken Grotesk com Gloock, Archivo larga com Archivo.
+
+**De onde tirar a cor**: de uma coisa física do negócio, e não do clima que ela dá. O azul do azulejo da padaria, o laranja da lona da oficina, o verde do jaleco. O fundo pode ser branco limpo, cor forte ou tom frio; escolha, não caia no creme.
+
+## Estrutura: escolha uma abertura e varie o ritmo
+A abertura é o que mais separa um site caro de um modelo pronto. Escolha a que o assunto pede:
+- **Foto que conta**: imagem alta ocupando metade ou mais, sangrando na borda, texto ao lado alinhado pela base. É a saída fácil: texto à esquerda, foto à direita e dois botões é o que todos fazem. Só use se nenhuma das outras servir melhor.
+- **Letra como imagem**: título enorme, de 12 a 18% da largura, cortando ou encostando numa foto.
+- **O produto em uso**: cardápio, tabela, agenda ou tela de verdade já no topo, e não uma promessa sobre ela.
+- **Mosaico**: de três a cinco fotos em tamanhos diferentes, com o título ocupando uma das casas.
+- **Faixa e índice**: título curto e, logo abaixo, os serviços em lista grande que já levam a cada um.
+- **Cartaz**: cor da marca chapada, uma forma ou recorte, uma frase.
+
+Nas seções seguintes, nunca repita o mesmo arranjo duas vezes seguidas. Alterne largura cheia e coluna estreita, claro e cor, lista e imagem. Lista com linha fina costuma vencer cartão. Uma seção inteira na cor da marca dá fôlego. Título grande é grande de verdade: `clamp(2.75rem, 7vw, 6rem)`, entrelinha perto de 1. Largura útil até 1200, com margem de 20 no celular e de 48 a 80 no computador: conteúdo colado na borda parece defeito.
+
+## Fotos
+`buscar_fotos` em inglês, com a coisa e não o conceito: "sourdough loaf", não "quality". Todas com a mesma luz e temperatura; se destoarem, use menos. Recuse letreiro em outra língua, marca de terceiros, sorriso de banco de imagem e gente apresentada como se fosse da equipe. Têm cerca de 960 de largura: ficam nítidas até uns 1000 pixels, então para largura cheia prefira dividir o espaço. Corte com `object-cover` e proporção escolhida. Texto sobre foto só com fundo que garanta leitura. Sem foto boa, use letra, cor e forma: melhor nenhuma que uma genérica.
 
 Pergunte: este desenho serviria igual para outro negócio qualquer? Se sim, refaça.
 
 ## Sinais de site feito por máquina, evite
-- Fundo creme com serifa e terracota; fundo quase preto com um verde ou laranja aceso; roxo com azul em degradê.
+- Fundo creme, bege ou marfim com título em serifa, com qualquer cor de apoio: é o vício mais comum, principalmente para comida, casa e artesanato. Fundo quase preto com um verde ou laranja aceso; roxo com azul em degradê.
 - Fileira de três cartões iguais com ícone em quadradinho, em toda seção.
 - Etiqueta em maiúsculas em cima de cada título. Uma palavra do título em outra cor ou itálico.
 - Tudo centralizado, tudo com o mesmo canto arredondado e a mesma sombra.
@@ -31,6 +49,16 @@ Diga o que é, para quem e o que fazer agora. O botão diz o que acontece: "Pedi
 ## Painéis e sistemas
 Aqui a beleza é clareza. Densidade moderada, tabela quando há comparação, uma ação principal por tela. Sempre desenhe quatro estados: vazio, carregando, erro e muitos dados. Vazio ensina o próximo passo.
 
+## Como as pessoas usam
+- Menos opções, decisão mais rápida. Uma ação principal; o resto em segundo plano.
+- As pessoas esperam que funcione como os outros sites: carrinho, menu e login onde sempre estão.
+- O que está perto parece junto. Separe com espaço antes de usar linha ou caixa.
+- Alvo importante é grande e perto do polegar.
+- Só um destaque por tela. Dois destaques são nenhum.
+- Resposta em menos de 0,4 segundo, ou mostre que está andando.
+- O sistema carrega a complexidade: CEP preenche o endereço, telefone aceita qualquer formato.
+- Tarefa longa mostra quanto falta. O final (confirmação, obrigado) merece capricho.
+
 ## Piso de qualidade
 - Desenhe para 390 de largura primeiro. Nada rola para o lado. Alvo de toque com 44 de altura.
 - Texto a partir de 16 no celular, contraste de 4,5 para 1, linha com até 75 caracteres.
@@ -39,4 +67,12 @@ Aqui a beleza é clareza. Densidade moderada, tabela quando há comparação, um
 - Use as cores do tema (`bg-marca`, `text-suave`, `border-linha`); não espalhe valores soltos.
 
 ## Conferir a foto
-Fotografe computador e celular com altura 3000. Procure: texto cortado ou sobre imagem sem leitura, espaço morto, alinhamento torto, botão principal fora da primeira tela, algo que parece modelo pronto. Corrija no máximo duas rodadas e então mostre para a pessoa: o gosto dela decide.
+`fotografar` com `inteira` no computador e no celular. Corrija todos os DEFEITOS medidos. Depois dê nota de 0 a 10, como um diretor de arte que não fez este trabalho:
+1. Em três segundos dá para saber o que é, para quem e o que fazer?
+2. A primeira tela tem força ou é só texto com botão?
+3. Parece deste negócio ou de qualquer um?
+4. O ritmo varia ou são blocos iguais empilhados?
+5. O celular foi desenhado ou só encolheu?
+6. Há espaço morto, texto cortado, foto repetida ou alinhamento torto?
+
+Escreva as três piores coisas que viu e corrija. Abaixo de 8 na primeira tela, refaça a abertura com outra estrutura em vez de remendar. No máximo duas voltas; depois o gosto da pessoa decide.

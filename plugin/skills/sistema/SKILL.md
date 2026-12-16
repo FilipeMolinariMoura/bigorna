@@ -33,6 +33,9 @@ export const listarPedidos = createServerFn({ method: "GET" }).handler(async () 
 - Esconder o botão não protege. Quem protege é `exigirPessoa()` na função, inclusive para editar e apagar.
 - Se cada pessoa só vê o que é dela, filtre por `pessoa.id` na consulta, vindo da sessão e nunca do navegador.
 
+## Antes de dar por pronto, tente quebrar
+Troque o número do registro na chamada e veja se vem o dado de outra pessoa (é a falha mais comum). Chame a função sem entrar na conta. Mande texto com `<script>`, aspas e 10 mil letras. Envie o formulário vinte vezes. Nada disso pode vazar, gravar lixo ou derrubar. Não use `dangerouslySetInnerHTML` com texto que veio de alguém.
+
 ## Banco
 `banco_alterar` cria tabelas e guarda o histórico em `banco/`. Toda tabela com `id bigint generated always as identity primary key`, `criado_em timestamptz not null default now()`, `not null` e `check` onde couber, e índice nas colunas de busca. Datas em `timestamptz`, dinheiro em centavos (`bigint`).
 
@@ -47,4 +50,10 @@ A prévia e o site usam o mesmo banco. Com o site no ar, só acrescente; para re
 - **WhatsApp**: o mais simples é um link `https://wa.me/55DDDNUMERO?text=...`. Envio automático exige serviço contratado.
 
 ## Provar que funciona
-Depois de montar a prévia, peça para a pessoa enviar um teste ou use a própria tela, confira com `banco_consultar` e apague o teste com o sim dela. Se falhar, `ver_registros`.
+Nunca entregue dizendo "falta testar". `testar` clica e preenche como uma pessoa:
+1. O cliente: preencha com nome "Teste Canteiro", envie e espere o texto de sucesso.
+2. A equipe: `como_equipe: true`, caminho `/painel`, e espere "Teste Canteiro" aparecer. Faça também a ação principal do painel.
+3. O erro: envie vazio, ou repita o mesmo horário, e veja se a mensagem ajuda.
+4. Sem login, `/painel` tem de mandar para a entrada.
+
+Apague o que o teste gravou, pelo nome exato. Se falhar, `ver_registros`. A foto do painel também passa pela conferência do guia `desenho`.

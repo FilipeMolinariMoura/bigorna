@@ -1,33 +1,47 @@
 ---
 name: comecar
-description: Começa um projeto novo no Canteiro, da conversa inicial à primeira prévia. Use quando a pessoa pedir um site ou sistema que ainda não existe.
+description: Começa um projeto novo no Canteiro e leva de um único pedido até a prévia pronta. Use quando a pessoa pedir um site ou sistema que ainda não existe.
 ---
 
-# Começar um projeto
+# Do pedido à prévia, sem parar
 
-## Descubra quatro coisas
-Pergunte só o que ainda não foi dito, de preferência numa mensagem só:
-1. O que é o negócio e para quem.
-2. O que a pessoa que entra deve conseguir fazer (chamar no WhatsApp, pedir orçamento, agendar, comprar, entrar no painel).
-3. O que já existe: logo, cores, fotos, textos, site ou Instagram atual.
-4. Quem vai cuidar disso no dia a dia e o que essa pessoa precisa ver.
+A pessoa disse uma frase. Ela espera ver um site pronto, não um questionário. Só pergunte antes se não der para saber qual é o negócio.
 
-Se ela já contou o bastante, não pergunte: comece.
+## 1. Decida (para você, sem mostrar)
+- Quem chega, com que dúvida, e o que deve fazer ao sair: uma ação principal.
+- Páginas e seções: guia `paginas`. Visual: guia `desenho`.
+- O que guarda dado: só o que o pedido exige. Agenda, pedidos, cadastro ou painel pedem o guia `sistema`.
+- O que falta saber. Não invente: vai vazio em `src/lib/negocio.ts` e vira a pergunta do final.
 
-## Devolva o combinado em linguagem comum
-De quatro a oito linhas: páginas, o que cada uma faz, o que fica guardado, quem entra no painel e o que fica para depois. Peça um sim. Sugira uma primeira versão pequena que já serve para usar.
-
-## Monte
+## 2. Prepare
 1. `criar_projeto` com nome curto, que vira endereço.
-2. Logo e fotos: `pedir_arquivo`. Não trave por isso; siga e encaixe depois.
-3. Leia o guia `desenho` e defina cores e fontes em `src/styles.css` antes da primeira tela.
-4. Troque título e descrição em `src/routes/__root.tsx`. Crie `public/favicon.svg`.
-5. Escreva a página principal com o conteúdo verdadeiro.
-6. `montar_previa`, `fotografar`, corrija, mostre.
+2. `usar_fontes` e, em paralelo, de duas a quatro `buscar_fotos` com termos diferentes. Escolha pelo olho; `guardar_fotos` só das que vão entrar.
+
+## 3. Escreva tudo numa leva
+Um `escrever_arquivos` com:
+- `src/lib/negocio.ts`: nome, frase e o que a pessoa contou. Mantenha os campos e o `linkWhatsapp`.
+- `src/styles.css`: troque as cores e mantenha o resto. Texto, botão e link já com contraste.
+- `src/components/`: topo, rodapé e as peças. `src/routes/`: as páginas.
+- `public/favicon.svg`: uma forma simples da marca, legível em 16 pixels.
+- `PROJETO.md`, a memória do projeto: Para quem e para quê, Páginas, O que fica guardado, Visual (regras que dá para conferir), Decisões e pendências com data. Sem senha nem dado de cliente.
+
+Site inteiro, com texto final em todas as seções. Nada de "em breve", enchimento ou botão que não leva a lugar nenhum. O bloco que depende de dado vazio não aparece: `{negocio.endereco && ...}`. Confira que a página continua bonita sem ele.
+
+## 4. Confira e melhore
+1. `montar_previa`, depois `fotografar` com `inteira` em computador e celular.
+2. Faça a conferência do guia `desenho` e corrija numa leva só. Os defeitos medidos são obrigatórios.
+3. Se grava dado ou tem login, `testar` o caminho do cliente e o da equipe, como manda o guia `sistema`.
+4. `criar_capa`, `montar_previa`, fotografe de novo a página inteira nas duas telas. Se ainda houver algo claramente errado, mais uma volta. Depois entregue.
+
+## 5. Entregue
+O link primeiro. Diga o que foi testado de verdade. Em até cinco linhas: o que o site tem e a decisão de visual. Depois, numa lista só, o que falta: WhatsApp, endereço, horário, fotos próprias (`pedir_arquivo`), preços. Diga que as fotos são de acervo, se forem. Termine com uma sugestão concreta do próximo passo e lembre que nada está no ar até ela mandar publicar.
 
 ## Como o projeto é por dentro
-- Páginas: `src/routes/`. `index.tsx` é a inicial; `contato.tsx` vira `/contato`. Cada uma usa `createFileRoute("/contato")` com `head` próprio (título e descrição).
-- Navegação interna com `Link` de `@tanstack/react-router`.
-- Peças repetidas: `src/components/`. Ícones: `lucide-react`.
-- Não edite `src/routeTree.gen.ts` nem troque o `vite.config.ts`.
-- Pacote novo: acrescente em `package.json` com versão exata, e só se fizer falta de verdade.
+- Páginas: `src/routes/`. `index.tsx` é a inicial; `contato.tsx` vira `/contato`. Cada uma usa `createFileRoute("/contato")({ head: () => ({ meta: [{ title }, { name: "description", content }] }), component })`.
+- O `__root.tsx` já monta título, descrição, imagem de compartilhamento e ícone a partir de `negocio`. Não precisa mexer.
+- Navegação interna com `Link` de `@tanstack/react-router`. Importe com `@/`.
+- Ícones: `lucide-react`. Ele não tem ícones de marcas (WhatsApp, Instagram): desenhe um SVG próprio ou use só texto.
+- Cores e letras do tema: `bg-fundo`, `text-texto`, `text-suave`, `bg-marca`, `text-sobre-marca`, `border-linha`, `font-titulo`, `font-texto`. Cor nova entra nos dois blocos de `styles.css`.
+- A página é montada primeiro no servidor: nada de `window`, data de hoje ou número aleatório direto no desenho; use `useEffect`.
+- Não edite `src/routeTree.gen.ts`, `src/fontes.css` nem o `vite.config.ts`.
+- Pacote novo em `package.json` com versão exata, e só se fizer falta. Conferidos: `motion` 14.14.0, `gsap` 3.15.1, `embla-carousel-react` 8.6.0, `recharts` 3.11.3, `three` 0.187.0.
