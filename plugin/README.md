@@ -21,7 +21,7 @@ No Claude Code, abra o menu de plugins, adicione o marketplace `FilipeMolinariMo
 ## O que vem dentro
 - **Conector**: 27 ferramentas para criar, editar, buscar fotos e fontes, ver, testar, publicar, voltar versão, cuidar do banco, do login e do domínio.
 - **Guias em português**: começar, páginas, desenho, referência, movimento, sistema, consertar e pôr no ar.
-- **Guias técnicos públicos**: desenho e conferência de telas, Postgres, funções de servidor, acessibilidade e busca. Origem, versão e licença em [TERCEIROS.md](TERCEIROS.md).
+- **Guias técnicos públicos**: desenho e conferência de telas, Postgres, acessibilidade e busca. Origem, versão e licença em [TERCEIROS.md](TERCEIROS.md).
 - **Dois revisores** para Claude Code e Cowork: visual e segurança.
 
 ## Cuidados embutidos

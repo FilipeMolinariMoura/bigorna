@@ -8,29 +8,10 @@ description: Banco de dados, login, formulários, painel, pagamento, e-mail e Wh
 ## Regra que não se quebra
 O navegador nunca fala com o banco. Todo dado passa por função de servidor, que confere a entrada e a permissão.
 
-```ts
-// src/lib/pedidos.ts
-import { createServerFn } from "@tanstack/react-start";
-import { z } from "zod";
-
-// publico: o visitante envia o próprio pedido pelo site
-export const criarPedido = createServerFn({ method: "POST" })
-  .inputValidator(z.object({ nome: z.string().trim().min(2).max(120), telefone: z.string().trim().min(10).max(20) }))
-  .handler(async ({ data }) => {
-    const { banco } = await import("./banco.server");
-    await banco()`insert into pedidos (nome, telefone) values (${data.nome}, ${data.telefone})`;
-    return { ok: true };
-  });
-
-export const listarPedidos = createServerFn({ method: "GET" }).handler(async () => {
-  await (await import("./acesso.server")).exigirPessoa();
-  const { banco } = await import("./banco.server");
-  return banco()<{ id: string; nome: string }[]>`select id::text, nome from pedidos order by criado_em desc limit 200`;
-});
-```
+O modelo a seguir, com uma função aberta e uma protegida, está comentado em `src/lib/banco.server.ts`, dentro de todo projeto. Leia esse arquivo antes de escrever a primeira função.
 
 - Toda função de servidor ou começa com `exigirPessoa()` ou leva na linha de cima `// publico: motivo`. Sem um dos dois a prévia não monta. `publico` só para o que um estranho pode ver ou fazer: enviar formulário, ver horário livre. Nunca para lista de clientes, pedidos ou pessoas, mesmo que assim a trava passe.
-- Valores sempre dentro de `${}` do `` sql`` ``. Nunca junte texto para formar consulta.
+- Valor entra na consulta sempre como parâmetro, do jeito que o modelo mostra. Nunca junte texto para formar consulta.
 - Arquivo com segredo ou banco termina em `.server.ts` e é importado dentro do `handler`.
 - Esconder o botão não protege. Quem protege é `exigirPessoa()` na função, inclusive para editar e apagar.
 - Se cada pessoa só vê o que é dela, filtre por `pessoa.id` na consulta, vindo da sessão e nunca do navegador.
