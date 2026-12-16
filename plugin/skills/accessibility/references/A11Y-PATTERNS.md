@@ -98,7 +98,7 @@ form.addEventListener('submit', (e) => {
 
     const errorSummary = document.getElementById('error-summary');
     errorSummary.textContent =
-      `${errors.length} errors found. Please fix them and try again.`;
+      errors.length + " errors found. Please fix them and try again.";
     errorSummary.focus();
   }
 });
@@ -207,7 +207,7 @@ Use `aria-live` to announce dynamic content changes to screen readers without mo
 
 ```javascript
 function showNotification(message, type = 'polite') {
-  const container = document.getElementById(`${type}-announcer`);
+  const container = document.getElementById(type + "-announcer");
   container.textContent = '';
   requestAnimationFrame(() => {
     container.textContent = message;

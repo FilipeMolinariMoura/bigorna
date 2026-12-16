@@ -4,8 +4,8 @@ Crie, publique e mantenha sites e sistemas completos conversando com o Claude em
 
 Um pedido basta. O Claude decide o que o site precisa, escolhe fotos livres e fontes, desenha as telas, cria o banco de dados, o login e o painel, monta uma prévia num endereço próprio, olha o resultado no computador e no celular, testa como um cliente faria, corrige e, quando você disser que pode, põe no ar. Se não gostar, volta para uma versão anterior.
 
-## Instalar
-1. No Claude, abra **Personalizar**, **Plugins**, **Adicionar marketplace** e cole `FilipeMolinariMoura/bigorna`. Instale a Bigorna.
+## Começar a usar
+1. No Claude, abra **Personalizar**, **Plugins**, **Adicionar marketplace** e cole `FilipeMolinariMoura/bigorna`. Depois ative a Bigorna.
 2. Conecte o conector Bigorna e digite o código de acesso. O acesso hoje é por convite.
 3. Escreva: *quero um site para a minha padaria, com pedidos pelo WhatsApp*.
 

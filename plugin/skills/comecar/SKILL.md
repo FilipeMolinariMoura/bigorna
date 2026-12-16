@@ -26,7 +26,7 @@ Um `escrever_arquivos` com:
 - o ícone do site, `favicon` em formato SVG dentro de `public/`: uma forma simples da marca, legível em 16 pixels.
 - `PROJETO.md`, a memória do projeto: Para quem e para quê, Páginas, O que fica guardado, Visual (regras que dá para conferir), Decisões e pendências com data. Sem senha nem dado de cliente.
 
-Site inteiro, com texto final em todas as seções. Nada de "em breve", enchimento ou botão que não leva a lugar nenhum. O bloco que depende de dado vazio não aparece: `{negocio.endereco && ...}`. Confira que a página continua bonita sem ele.
+Site inteiro, com texto final em todas as seções. Nada de "em breve", enchimento ou botão que não leva a lugar nenhum. O bloco que depende de dado vazio não aparece. Confira que a página continua bonita sem ele.
 
 ## 4. Confira e melhore
 1. `montar_previa`, depois `fotografar` com `inteira` em computador e celular.
@@ -38,11 +38,4 @@ Site inteiro, com texto final em todas as seções. Nada de "em breve", enchimen
 O link primeiro. Diga o que foi testado de verdade. Em até cinco linhas: a ideia da primeira tela, com o convite para mexer nela, e o que o site tem. Depois, numa lista só, o que falta: WhatsApp, endereço, horário, fotos próprias (`pedir_arquivo`), preços. Diga que as fotos são de acervo, se forem. Termine com uma sugestão concreta do próximo passo e lembre que nada está no ar até ela mandar publicar.
 
 ## Como o projeto é por dentro
-- Páginas: `src/routes/`. `index.tsx` é a inicial; `contato.tsx` vira `/contato`. Cada uma tem título e descrição próprios; a resposta de `criar_projeto` mostra o formato.
-- O `__root.tsx` já monta título, descrição, imagem de compartilhamento e ícone a partir de `negocio`. Não precisa mexer.
-- Navegação interna com `Link` de `@tanstack/react-router`. Importe com `@/`.
-- Ícones: `lucide-react`. Ele não tem ícones de marcas (WhatsApp, Instagram): desenhe um SVG próprio ou use só texto.
-- Cores e letras do tema: `bg-fundo`, `text-texto`, `text-suave`, `bg-marca`, `text-sobre-marca`, `border-linha`, `font-titulo`, `font-texto`. Cor nova entra nos dois blocos de `styles.css`.
-- A página é montada primeiro no servidor: nada de `window`, data de hoje ou número aleatório direto no desenho; use `useEffect`.
-- Não edite `src/routeTree.gen.ts`, `src/fontes.css` nem o `vite.config.ts`.
-- Biblioteca nova, só se fizer falta, e de preferência uma das conferidas, que a resposta de `criar_projeto` lista com a versão.
+Está em `COMO-FUNCIONA.md`, na raiz de todo projeto novo: páginas, navegação, ícones, cores, o que não mexer e as bibliotecas conferidas. Leia junto com os arquivos iniciais, antes de escrever.

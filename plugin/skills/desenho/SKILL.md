@@ -31,7 +31,7 @@ Ela reaparece pequena em mais um ou dois lugares (divisória, confirmação, íc
 Escreva para você, em poucas linhas:
 - **Assunto**: material, ferramenta, lugar e ritmo deste negócio.
 - **Cores**: de 4 a 6, com função. Uma cor de marca, usada com economia.
-- **Letra**: uma ou duas famílias, com motivo. `usar_fontes` instala qualquer uma do Google Fonts. Fuja das que todo mundo usa: Inter, Roboto, Poppins, Montserrat, Playfair, Fraunces, Instrument Serif, Space Grotesk.
+- **Letra**: uma ou duas famílias, com motivo. `usar_fontes` põe no projeto qualquer uma do Google Fonts. Fuja das que todo mundo usa: Inter, Roboto, Poppins, Montserrat, Playfair, Fraunces, Instrument Serif, Space Grotesk.
 
 **Cores que funcionam**: duas que combinam ocupam quase tudo; a terceira, inesperada, só aparece no que deve ser clicado. **Pares de letra gratuitos** para começar a pensar, não para repetir: Nunito Sans com Bowlby One, Oswald com uma manuscrita, Familjen Grotesk com Young Serif, Bricolage Grotesque sozinha, Hanken Grotesk com Gloock, Archivo larga com Archivo.
 
