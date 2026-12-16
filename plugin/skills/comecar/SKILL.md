@@ -45,4 +45,4 @@ O link primeiro. Diga o que foi testado de verdade. Em até cinco linhas: a idei
 - Cores e letras do tema: `bg-fundo`, `text-texto`, `text-suave`, `bg-marca`, `text-sobre-marca`, `border-linha`, `font-titulo`, `font-texto`. Cor nova entra nos dois blocos de `styles.css`.
 - A página é montada primeiro no servidor: nada de `window`, data de hoje ou número aleatório direto no desenho; use `useEffect`.
 - Não edite `src/routeTree.gen.ts`, `src/fontes.css` nem o `vite.config.ts`.
-- Pacote novo em `package.json` com versão exata, e só se fizer falta. Conferidos: `motion` 14.14.0, `gsap` 3.15.1, `embla-carousel-react` 8.6.0, `recharts` 3.11.3, `three` 0.187.0.
+- Biblioteca nova, só se fizer falta, entra na lista de dependências do projeto com versão exata. Conferidas: `motion` 14.14.0, `gsap` 3.15.1, `embla-carousel-react` 8.6.0, `recharts` 3.11.3, `three` 0.187.0.

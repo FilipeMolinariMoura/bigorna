@@ -11,7 +11,7 @@ Um pedido basta. O Claude decide o que o site precisa, escolhe fotos livres e fo
 
 Prefere só o conector? Em **Personalizar**, **Conectores**, **Adicionar conector personalizado**, cole `https://bigorna.romainsidesales.com/mcp`. Os guias vêm junto.
 
-No Claude Code: `/plugin marketplace add FilipeMolinariMoura/bigorna` e `/plugin install bigorna@bigorna`.
+No Claude Code, abra o menu de plugins, adicione o marketplace `FilipeMolinariMoura/bigorna` e ative a Bigorna.
 
 ## Exemplos de pedido
 - *Quero um site para a padaria do meu pai, em Jaraguá do Sul. Faz pão de fermentação natural, cuca e aceita encomenda.* Recebe a prévia de um site completo, com fotos e textos, e a lista do que falta informar.
@@ -31,6 +31,6 @@ No Claude Code: `/plugin marketplace add FilipeMolinariMoura/bigorna` e `/plugin
 - Cada projeto tem banco e senha próprios.
 
 ## Dados e suporte
-O conector envia ao servidor da Bigorna os arquivos e pedidos dos seus projetos. A busca de fotos manda só o termo buscado ao Openverse; as fontes vêm do Fontsource. [Privacidade](https://bigorna.romainsidesales.com/privacidade). Dúvidas e problemas: [abra um pedido](https://github.com/FilipeMolinariMoura/bigorna/issues).
+O conector envia ao servidor da Bigorna os arquivos e pedidos dos seus projetos. Ele também entrega, a partir desse servidor, os mesmos guias que vêm neste plugin, para quem usa só o conector. A busca de fotos manda só o termo buscado ao Openverse; as fontes vêm do Fontsource. [Privacidade](https://bigorna.romainsidesales.com/privacidade). Dúvidas e problemas: [abra um pedido](https://github.com/FilipeMolinariMoura/bigorna/issues).
 
 Licença MIT. As skills de terceiros mantêm as licenças delas.

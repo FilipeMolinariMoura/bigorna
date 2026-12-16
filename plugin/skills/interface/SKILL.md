@@ -62,7 +62,7 @@ Review the project's screens against the rules below. Output concise but compreh
 
 - `…` not `...`
 - Curly quotes `“` `”` not straight `"`
-- Non-breaking spaces: `10&nbsp;MB`, `⌘&nbsp;K`, brand names
+- Non-breaking spaces between number and unit (10 MB), in shortcuts (⌘ K) and in brand names
 - Loading states end with `…`: `"Loading…"`, `"Saving…"`
 - `font-variant-numeric: tabular-nums` for number columns/comparisons
 - Use `text-wrap: balance` or `text-pretty` on headings (prevents widows)
@@ -140,7 +140,7 @@ Review the project's screens against the rules below. Output concise but compreh
 
 ### Content & Copy
 
-- Active voice: "Install the CLI" not "The CLI will be installed"
+- Active voice: "Save the file" not "The file will be saved"
 - Title Case for headings/buttons (Chicago style)
 - Numerals for counts: "8 deployments" not "eight"
 - Specific button labels: "Save API Key" not "Continue"
